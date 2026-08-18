@@ -18,6 +18,14 @@ The project focuses on testing application behavior, user interactions, componen
 
 ---
 
+## 🌐 Live Preview
+
+🚀 **[View Live Demo](https://react-testing-web.netlify.app/)**
+
+> Explore the React Testing Course directly in your browser.
+
+---
+
 ## 🛠️ Tech Stack
 
 | Technology               | Purpose                       |
