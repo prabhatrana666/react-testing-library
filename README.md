@@ -12,9 +12,9 @@
 
 ## 📖 About
 
-**React Testing Course** is a practical project for learning and practicing modern frontend testing with **React, Vitest, and React Testing Library**.
+**React Testing Course** is a practical project for learning and practicing modern frontend testing with **React, Vitest, and React Testing Library**. It uses the **GitHub API** to **fetch real-time data** and provides test cases to validate components, API responses, user interactions, state changes, and application behavior.
 
-The project focuses on testing application behavior, user interactions, components, state changes, and asynchronous operations.
+The project focuses on writing reliable tests for real-world API-driven React applications, with an emphasis on testing from the user's perspective.
 
 ---
 
