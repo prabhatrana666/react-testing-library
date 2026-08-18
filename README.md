@@ -306,7 +306,7 @@ Frontend Developer focused on building modern, accessible, and reliable web appl
 ### Connect
 
 - 🌐 Portfolio — [prabhatrana.online](https://prabhatrana.online)
-- 💼 LinkedIn — [Prabhat Rana](https://www.linkedin.com/)
+- 💼 LinkedIn — [Prabhat Rana](https://www.linkedin.com/in/prabhat-rana/)
 - 🐙 GitHub — [@prabhatrana666](https://github.com/prabhatrana666)
 
 ---
