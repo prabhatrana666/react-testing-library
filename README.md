@@ -315,7 +315,3 @@ Frontend Developer focused on building modern, accessible, and reliable web appl
 If you find this repository useful for learning React testing, consider giving it a **⭐ star** on GitHub.
 
 ---
-
-### 🧪 Built with React • TypeScript • Vite • Vitest • React Testing Library
-
-**Learn → Test → Improve → Ship with confidence.**
