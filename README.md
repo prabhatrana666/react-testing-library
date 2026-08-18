@@ -242,19 +242,6 @@ Instead of manually checking every feature after every change, automated tests p
 
 ---
 
-## 🔧 Available Scripts
-
-| Command            | Description                  |
-| ------------------ | ---------------------------- |
-| `npm run dev`      | Start development server     |
-| `npm run build`    | Build production application |
-| `npm run preview`  | Preview production build     |
-| `npm run lint`     | Run ESLint                   |
-| `npm test`         | Run Vitest                   |
-| `npm run coverage` | Generate test coverage       |
-
----
-
 ## 🌱 Learning Approach
 
 This repository is being developed progressively, with each exercise focusing on a specific testing concept.
@@ -284,7 +271,7 @@ This repository is primarily a learning project, but suggestions and improvement
 If you find an issue or have an idea for improving the testing examples, feel free to open an issue or submit a pull request.
 
 ---
---
+
 ## 👨‍💻 Author
 
 **Prabhat Rana**
