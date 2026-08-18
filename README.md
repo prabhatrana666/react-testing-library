@@ -284,19 +284,7 @@ This repository is primarily a learning project, but suggestions and improvement
 If you find an issue or have an idea for improving the testing examples, feel free to open an issue or submit a pull request.
 
 ---
-
-## 📚 Resources
-
-* [React Documentation](https://react.dev/)
-* [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/)
-* [Vitest Documentation](https://vitest.dev/)
-* [Testing Library User Event](https://testing-library.com/docs/user-event/intro/)
-* [jest-dom Documentation](https://github.com/testing-library/jest-dom)
-* [TypeScript Documentation](https://www.typescriptlang.org/docs/)
-* [Vite Documentation](https://vite.dev/)
-
----
-
+--
 ## 👨‍💻 Author
 
 **Prabhat Rana**
